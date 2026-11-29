@@ -1,0 +1,286 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="rag-target" name="Целевая архитектура RAG">
+    <mxGraphModel dx="1745" dy="1851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="958" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Jadjy1lnj8ip796EUuX3-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E6E6E6;" value="" vertex="1">
+          <mxGeometry height="190" width="1440" x="40" y="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E6E6E6;" value="" vertex="1">
+          <mxGeometry height="280" width="708.5" x="40" y="-490" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E6E6E6;" value="" vertex="1">
+          <mxGeometry height="280" width="587" x="893" y="-490" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#E6E6E6;" value="" vertex="1">
+          <mxGeometry height="210" width="1440" x="40" y="-740" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 29px;&quot;&gt;Поиск по корпоративным документам&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="538" x="42" y="-790" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-6" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-8" connectable="0" parent="Jadjy1lnj8ip796EUuX3-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="файлы" vertex="1">
+          <mxGeometry relative="1" x="-0.0321" y="-4" as="geometry">
+            <mxPoint x="-4" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-2" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Корпоративные документы&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;PDF и DOCX&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="170" x="74" y="-680" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Индексация документов&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="231" x="47" y="-730" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-7" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-9" connectable="0" parent="Jadjy1lnj8ip796EUuX3-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="текст и источник" vertex="1">
+          <mxGeometry relative="1" x="-0.1111" y="1" as="geometry">
+            <mxPoint x="5" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Извлечение текста&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Страница или раздел&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="330" y="-670" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-11" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-10" value="фрагменты">
+          <mxGeometry relative="1" x="0.1579" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="0.0993" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="-560" />
+              <mxPoint x="1325" y="-560" />
+            </Array>
+            <mxPoint x="790" y="-610" as="sourcePoint" />
+            <mxPoint x="1325" y="-610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-19" connectable="0" parent="Jadjy1lnj8ip796EUuX3-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 13px; background-color: rgb(255, 255, 255);&quot;&gt;текст фрагментов и метаданные&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0835" y="-2" as="geometry">
+            <mxPoint x="-19" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Разбиение по структуре&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Чанк + источник&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="675" y="-670" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-13" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-14" connectable="0" parent="Jadjy1lnj8ip796EUuX3-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 13px; background-color: rgb(255, 255, 255);&quot;&gt;dense-векторы&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1576" y="2" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-10" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Эмбеддинги&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;bge-m3&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="1000" y="-680" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Индексация&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Dense и sparse BM25&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="1240" y="-670" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-69" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-71" connectable="0" parent="Jadjy1lnj8ip796EUuX3-69" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="поиск по плотным векторам" vertex="1">
+          <mxGeometry relative="1" x="-0.0297" y="-1" as="geometry">
+            <mxPoint x="-11" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-72" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1345" y="-320" />
+              <mxPoint x="1025" y="-320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-73" connectable="0" parent="Jadjy1lnj8ip796EUuX3-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="поиск по разреженным векторам" vertex="1">
+          <mxGeometry relative="1" x="-0.8667" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-21" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Коллекция документов&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Векторы, текст, метаданные&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="190" x="1250" y="-470" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-22" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.443;entryY=-0.045;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-21" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 13px; background-color: rgb(255, 255, 255);&quot;&gt;dense + sparse + payload&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.4791" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-64" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="Jadjy1lnj8ip796EUuX3-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1345" y="-180" />
+              <mxPoint x="502" y="-180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-65" connectable="0" parent="Jadjy1lnj8ip796EUuX3-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 13px; background-color: rgb(255, 255, 255);&quot;&gt;топ-K фрагментов с источниками&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0614" y="-5" as="geometry">
+            <mxPoint x="-1" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;RRF&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Объединяет по рангам&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="217" x="1236.5" y="-300" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-26" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-27" connectable="0" parent="Jadjy1lnj8ip796EUuX3-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ранги по смыслу" vertex="1">
+          <mxGeometry relative="1" x="-0.05" y="2" as="geometry">
+            <mxPoint y="-44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Dense / HNSW&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;По смыслу&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="950" y="-420" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-28" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="-270" />
+              <mxPoint x="1150" y="-255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-29" connectable="0" parent="Jadjy1lnj8ip796EUuX3-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ранги по словам" vertex="1">
+          <mxGeometry relative="1" x="0.0885" y="-2" as="geometry">
+            <mxPoint x="1" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Sparse / BM25&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;По словам и номерам&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="156" x="947" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000, #b89bea);" value="&lt;span style=&quot;caret-color: rgb(101, 68, 160); font-family: Arial; font-size: 16px; font-weight: 700; text-align: left;&quot;&gt;Qdrant&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="905" y="-480" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-38" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-34" value="вопрос">
+          <mxGeometry relative="1" x="0.0361" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Сотрудник&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="67" y="-380" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-39" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-40" connectable="0" parent="Jadjy1lnj8ip796EUuX3-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="текст" vertex="1">
+          <mxGeometry relative="1" x="0.0107" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-41" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="-340" />
+              <mxPoint x="480" y="-260" />
+            </Array>
+            <mxPoint x="450" y="-340" as="sourcePoint" />
+            <mxPoint x="516.5" y="-260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-42" connectable="0" parent="Jadjy1lnj8ip796EUuX3-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="текст" vertex="1">
+          <mxGeometry relative="1" x="0.0453" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-62" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-51">
+          <mxGeometry relative="1" x="-0.0467" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="-10" />
+              <mxPoint x="804.5" y="-10" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-63" connectable="0" parent="Jadjy1lnj8ip796EUuX3-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="исходный вопрос" vertex="1">
+          <mxGeometry relative="1" x="0.297" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Сервис RAG&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Принимает вопрос&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="-380" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-43" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-44" connectable="0" parent="Jadjy1lnj8ip796EUuX3-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="вектор вопроса" vertex="1">
+          <mxGeometry relative="1" x="-0.0505" y="12" as="geometry">
+            <mxPoint x="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-35" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Эмбеддинг вопроса&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;bge-m3&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="201" x="520" y="-430" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-45" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-46" connectable="0" parent="Jadjy1lnj8ip796EUuX3-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="поисковые термы" vertex="1">
+          <mxGeometry relative="1" x="0.0207" y="-5" as="geometry">
+            <mxPoint y="-28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Подготовка запроса&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;по словам и номерам&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="208" x="516.5" y="-300" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000, #59ac98);" value="&lt;span style=&quot;caret-color: rgb(24, 120, 97); font-family: Arial; font-size: 16px; font-weight: 700; text-align: left;&quot;&gt;Подготовка вопроса&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="191" x="59" y="-470" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Просьба уточнить&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;или сообщить об отсутствии данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="261" x="59" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-54" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-55" connectable="0" parent="Jadjy1lnj8ip796EUuX3-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="нет" vertex="1">
+          <mxGeometry relative="1" x="0.0263" y="-5" as="geometry">
+            <mxPoint x="2" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-56" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="-95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-57" connectable="0" parent="Jadjy1lnj8ip796EUuX3-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="да, контекст" vertex="1">
+          <mxGeometry relative="1" x="0.017" y="-2" as="geometry">
+            <mxPoint x="-4" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-50" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 15px;&quot;&gt;Есть опора&lt;br&gt;в документах?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="170" x="417" y="-155" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-58" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-59" connectable="0" parent="Jadjy1lnj8ip796EUuX3-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="промпт" vertex="1">
+          <mxGeometry relative="1" x="-0.1343" y="3" as="geometry">
+            <mxPoint x="-3" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Сборка промпта&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Вопрос + фрагменты&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="201" x="704" y="-135" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-60" edge="1" parent="1" source="Jadjy1lnj8ip796EUuX3-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.008;entryY=0.409;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Jadjy1lnj8ip796EUuX3-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-61" connectable="0" parent="Jadjy1lnj8ip796EUuX3-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ответ" vertex="1">
+          <mxGeometry relative="1" x="-0.1275" y="1" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-52" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Языковая модель&lt;/span&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Генерирует ответ&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="195" x="1015" y="-135" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Ответ сотруднику&lt;/b&gt;&lt;br style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;&lt;span style=&quot;caret-color: rgb(24, 45, 66); color: rgb(24, 45, 66); font-family: Arial; font-size: 16px;&quot;&gt;Текст и ссылки на источники&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="201" x="1266" y="-135" as="geometry" />
+        </mxCell>
+        <mxCell id="Jadjy1lnj8ip796EUuX3-68" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#000000;" value="&lt;span style=&quot;caret-color: rgb(24, 120, 97); font-family: Arial; font-size: 16px; font-weight: 700; text-align: left;&quot;&gt;Проверка контекста и ответ&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="244" x="67" y="-20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
